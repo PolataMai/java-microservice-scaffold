@@ -1,0 +1,3 @@
+src/main/java/{{packagePath}}/infrastructure/dubbo/WorkItemNotificationRpcService.java|/scaffold/dubbo/WorkItemNotificationRpcService.java.tpl|true|false
+src/main/java/{{packagePath}}/infrastructure/dubbo/DubboWorkItemNotificationGateway.java|/scaffold/dubbo/DubboWorkItemNotificationGateway.java.tpl|true|false
+src/main/resources/application-dubbo.yml|/scaffold/dubbo/application-dubbo.yml.tpl|false|false

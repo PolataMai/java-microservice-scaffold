@@ -1,0 +1,11 @@
+title = "java-microservice-scaffold gitleaks configuration"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Known non-secret identifiers used in documentation and configuration placeholders."
+regexTarget = "match"
+regexes = [
+  '''\$\{MYSQL_PASSWORD\}'''
+]

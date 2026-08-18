@@ -1,0 +1,2 @@
+src/main/java/{{packagePath}}/infrastructure/mysql/MysqlWorkItemRepository.java|/scaffold/mysql/MysqlWorkItemRepository.java.tpl|true|false
+src/main/resources/application-mysql.yml|/scaffold/mysql/application-mysql.yml.tpl|false|false

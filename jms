@@ -1,0 +1,12 @@
+#!/bin/sh
+set -eu
+
+project_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+jar="$project_dir/scaffold-cli/target/jms.jar"
+
+if [ ! -f "$jar" ]; then
+  printf '%s\n' 'CLI is not built. Run ./mvnw package first.' >&2
+  exit 1
+fi
+
+exec java -jar "$jar" "$@"

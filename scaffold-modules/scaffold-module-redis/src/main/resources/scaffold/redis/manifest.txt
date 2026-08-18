@@ -1,0 +1,2 @@
+src/main/java/{{packagePath}}/infrastructure/redis/RedisWorkItemCache.java|/scaffold/redis/RedisWorkItemCache.java.tpl|true|false
+src/main/resources/application-redis.yml|/scaffold/redis/application-redis.yml.tpl|false|false
